@@ -26,7 +26,7 @@ sha256sum -c GhostTR-linux-x86_64.sha256
 
 ## 2. Run from Source (Python 3.10+)
 ```bash
-git clone https://github.com
+git clone https://github.com/Teddy80-NC/GhostTracking-
 cd GhostTracking-
 python3 -m venv venv
 ./venv/bin/pip install -r requirements.txt
